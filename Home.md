@@ -21,6 +21,7 @@ Volg de development-lifecycle van het project:
 *  **Projectleden**
 
 Maak kennis met het team achter dit project:
+
      - Rosa Hoffer en Joelle Verspeek van [Studio RQST](https://github.com/studioRQST)
 
 

@@ -24,6 +24,12 @@ Volg de development-lifecycle van het project:
      - Rosa Hoffer en Joelle Verspeek van [Studio RQST](https://github.com/studioRQST)
 
 
+## Extra’s
+
+- [Officiële website van Massagepraktijk Amy de Wit](https://www.amydewit.nl)
+- [Studio RQST](https://www.rqst.studio)
+
+
 Bedankt voor het bezoeken van de wiki van Massagepraktijk Amy de Wit. We hopen dat je hier de informatie vindt die je nodig hebt.
 
 

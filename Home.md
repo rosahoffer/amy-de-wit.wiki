@@ -8,7 +8,7 @@ Welkom bij de wiki van ons project! Deze wiki biedt gedetailleerde informatie en
 
 Hier is een overzicht van de belangrijkste secties in onze wiki:
 
-1. **Projectdocumentatie**
+* **Projectdocumentatie**
 
    Volg de development-lifecycle van het project:
      1. [Analyseren](./1.-Analyseren)  
@@ -17,7 +17,7 @@ Hier is een overzicht van de belangrijkste secties in onze wiki:
      4. [Integreren](./4.-Integreren)  
      5. [Testen](./5.-Testen)
 
-2. **Projectleden**
+*  **Projectleden**
 
    - Maak kennis met het team achter dit project:
      - Rosa Hoffer en Joelle Verspeek van [Studio RQST](https://github.com/studioRQST)

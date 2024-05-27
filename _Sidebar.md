@@ -1,8 +1,8 @@
 <h1>
   <a href="../wiki">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rosahoffer/amy-de-wit/assets/112861375/e01d1bd7-2650-4e5a-8235-d59b8d446cc5">
-      <img src="https://github.com/rosahoffer/amy-de-wit/assets/112861375/e01d1bd7-2650-4e5a-8235-d59b8d446cc5">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rosahoffer/amy-de-wit/assets/112861375/d80ef872-d5be-49bd-9ee1-347dd38bf2ad">
+      <img src="https://github.com/rosahoffer/amy-de-wit/assets/112861375/d80ef872-d5be-49bd-9ee1-347dd38bf2ad">
     </picture>
   </a>
 </h1>

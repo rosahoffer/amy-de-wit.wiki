@@ -1,8 +1,8 @@
 <h1>
   <a href="../wiki">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rosahoffer/RQST/assets/112861375/57c89b24-243d-4d69-b83a-3b92f66b578f">
-      <img alt="RQST-logo-purple" src="https://github.com/rosahoffer/RQST/assets/112861375/57c89b24-243d-4d69-b83a-3b92f66b578f">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rosahoffer/amy-de-wit/assets/112861375/e01d1bd7-2650-4e5a-8235-d59b8d446cc5">
+      <img src="https://github.com/rosahoffer/amy-de-wit/assets/112861375/e01d1bd7-2650-4e5a-8235-d59b8d446cc5">
     </picture>
   </a>
 </h1>

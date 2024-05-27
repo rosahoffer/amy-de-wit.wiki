@@ -23,4 +23,6 @@ Volg de development-lifecycle van het project:
    - Maak kennis met het team achter dit project:
      - Rosa Hoffer en Joelle Verspeek van [Studio RQST](https://github.com/studioRQST)
 
+Bedankt voor het bezoeken van de wiki van Massagepraktijk Amy de Wit. We hopen dat je hier de informatie vindt die je nodig hebt.
+
 

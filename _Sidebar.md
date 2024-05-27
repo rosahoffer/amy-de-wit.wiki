@@ -20,15 +20,7 @@
 ## 💸 Minor Ondernemen
 
 - [Texel](./Coach-Sessies-Texel)  
-- [De StartUp Factory](./De-StartUp-Factory)  
-- [Branding en Marketing](./Branding-en-Marketing)  
-- [Bedrijfsklaar](./bedrijfsklaar)  
-- [Sales](./sales)  
-- [Creatieve Campagnes](./creatieve-campagnes)
 
 ## ✨ Extra’s
 
 - [Ontwikkelingen in het Vakgebied](./Ontwikkelingen-in-het-Vakgebied)
-- [Projectbeschrijving - Studio RQST](./Projectbeschrijving-%E2%80%90-Studio-RQST-Portfolio-Website)
-- [Eerste Klantgesprek](./Eerste-Klantgesprek)
-- [Samenwerking met Joellë](./Samenwerking-met-Joell%C3%AB)

@@ -23,4 +23,5 @@
 
 ## ✨ Extra’s
 
-- [Ontwikkelingen in het Vakgebied](./Ontwikkelingen-in-het-Vakgebied)
+- [Officiële website van Massagepraktijk Amy de Wit](https://www.amydewit.nl)
+- [Studio RQST](https://www.rqst.studio)

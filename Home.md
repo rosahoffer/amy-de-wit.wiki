@@ -11,11 +11,11 @@ Hier is een overzicht van de belangrijkste secties in onze wiki:
 1. **Projectdocumentatie**
 
    - Volg de development-lifecycle van het project:
-     - [Analyse](#)
-     - [Ontwerp](#)
-     - [Bouw](#)
-     - [Integratie](#)
-     - [Testen](#)
+     1. [Analyseren](./1.-Analyseren)  
+     2. [Ontwerpen](./2.-Ontwerpen)  
+     3. [Bouwen](./3.-Bouwen)  
+     4. [Integreren](./4.-Integreren)  
+     5. [Testen](./5.-Testen)
 
 2. **Projectleden**
 

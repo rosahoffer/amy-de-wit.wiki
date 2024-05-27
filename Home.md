@@ -10,7 +10,7 @@ Hier is een overzicht van de belangrijkste secties in onze wiki:
 
 1. **Projectdocumentatie**
 
-   - Volg de development-lifecycle van het project:
+   Volg de development-lifecycle van het project:
      1. [Analyseren](./1.-Analyseren)  
      2. [Ontwerpen](./2.-Ontwerpen)  
      3. [Bouwen](./3.-Bouwen)  

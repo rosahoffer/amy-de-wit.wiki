@@ -27,7 +27,8 @@ Leer meer over onze samenwerking van Studio RQST
 Maak kennis met het team achter dit project:
 
 * Rosa Hoffer en Joelle Verspeek van [Studio RQST](https://github.com/studioRQST)
-## Extra’s 🌟
+
+## 🌟 Extra’s
 
 - [Officiële website van Massagepraktijk Amy de Wit](https://www.amydewit.nl)
 - [Studio RQST](https://www.rqst.studio)

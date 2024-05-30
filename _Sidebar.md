@@ -17,9 +17,9 @@
 4. [Integreren](./4.-Integreren)  
 5. [Testen](./5.-Testen)
 
-## 💸 Minor Ondernemen
+## 💸 Samenwerking Studio RQST
 
-- [Texel](./Coach-Sessies-Texel)  
+- Kampvuursessie  
 
 ## ✨ Extra’s
 

@@ -19,7 +19,7 @@
 
 ## 💸 Samenwerking Studio RQST
 
-- [Kampvuursessie](./Kampvuursessie) 
+- [Kampvuursessie](./Samenwerking-met-Joell%C3%AB) 
 
 ## ✨ Extra’s
 

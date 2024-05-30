@@ -1,7 +1,3 @@
-Hier is een uitgebreidere en mooiere versie van de documentatie over jullie samenwerking:
-
----
-
 ## Hoe heb je de samenwerking ervaren?
 
 ### Joelle:
@@ -63,7 +59,3 @@ Om meer structuur te brengen binnen onze organisatie hebben we afgesproken om ee
 ### Extern
 
 - **Boekhouding:** De boekhoudingstaken van ons bedrijf worden uitbesteed aan externe boekhoudprofessionals. Zij zijn verantwoordelijk voor het bijhouden van financiële records, het opstellen van financiële overzichten en het indienen van belastingaangiften namens ons bedrijf.
-
----
-
-Ik hoop dat deze uitgebreide en mooiere versie van jullie documentatie helpt! Laat het me weten als je nog meer aanpassingen wilt.

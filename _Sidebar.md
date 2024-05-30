@@ -19,7 +19,7 @@
 
 ## 💸 Samenwerking Studio RQST
 
-- Kampvuursessie  
+- [Kampvuursessie](./Kampvuursessie) 
 
 ## ✨ Extra’s
 

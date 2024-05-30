@@ -17,7 +17,7 @@
 4. [Integreren](./4.-Integreren)  
 5. [Testen](./5.-Testen)
 
-## 💸 Samenwerking Studio RQST
+## 🤝 Samenwerking Studio RQST
 
 - [Kampvuursessie](./Samenwerking-met-Joell%C3%AB) 
 

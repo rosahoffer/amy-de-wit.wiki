@@ -34,4 +34,5 @@ Maak kennis met het team achter dit project:
 - [Studio RQST](https://www.rqst.studio)
 
 
+
 Bedankt voor het bezoeken van de wiki van Massagepraktijk Amy de Wit. We hopen dat je hier de informatie vindt die je nodig hebt.

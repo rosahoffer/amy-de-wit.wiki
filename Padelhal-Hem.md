@@ -25,4 +25,4 @@ Recentelijk zijn Jan en Arie begonnen met het verhuren van Padelbanen en dit loo
 - Integratie van een externe link voor het reserveren van een padelbaan
 
 ## Samenvatting
-In dit project hebben we een spannende kans gekregen om de branding en website te ontwikkelen voor Padelhal Hem. Na een inspirerend gesprek met Jan Langedijk, hebben we duidelijk de werkzaamheden vastgesteld die nodig zijn voor het succes van dit project. Met een focus op het ontwerpen van een frisse branding en het bouwen van een gebruiksvriendelijke website, zijn we klaar om de Padelhal Hem online te laten schitteren.
+**In dit project hebben we een spannende kans gekregen om de branding en website te ontwikkelen voor Padelhal Hem. Na een inspirerend gesprek met Jan Langedijk, hebben we duidelijk de werkzaamheden vastgesteld die nodig zijn voor het succes van dit project. Met een focus op het ontwerpen van een frisse branding en het bouwen van een gebruiksvriendelijke website, zijn we klaar om de Padelhal Hem online te laten schitteren.**

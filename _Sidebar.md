@@ -26,4 +26,4 @@
 
 - [Officiële website van Massagepraktijk Amy de Wit](https://www.amydewit.nl)
 - [Studio RQST](https://www.rqst.studio)
-- [Nieuwe klant Padelhal Hem](./Padelhal Hem) 
+- [Nieuwe klant Padelhal Hem](./Padelhal-Hem) 

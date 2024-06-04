@@ -21,6 +21,7 @@
 
 - [Daily Stand-ups](./Daily-Standups) 
 - [Kampvuursessie](./Samenwerking-met-Joell%C3%AB) 
+- [Rolverdeling](./Rolverdeling-Studio-RQST)
 
 ## ✨ Extra’s
 

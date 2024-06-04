@@ -1,4 +1,4 @@
-## Rolverdeling Studio RQST
+## Samenwerking van ons bedrijf
 
 Om meer structuur te brengen binnen onze organisatie hebben we afgesproken om een duidelijkere onderlinge taakverdeling te maken. Dit gaan wij toepassen in alle projecten die nog volgen. De taakverdeling betekent dat iemand eindverantwoordelijk is. Dit betekent niet dat alles individueel wordt gemaakt en bepaald, maar dat er meer structuur en duidelijkheid is over wie waarvoor verantwoordelijk is.
 

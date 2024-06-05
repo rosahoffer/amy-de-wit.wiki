@@ -1,4 +1,4 @@
-# Nieuw Project: Padelhal Hem
+# Nieuw Project: Padelhal Hem 🎾
 
 Geweldig nieuws! We hebben weer een nieuwe klant aan boord: de Padelhal in Hem. Via mijn broer ben ik in contact gekomen met Jan Langedijk, zoon van Arie Langedijk van Jan Langedijk Bloembollen. Na een gesprek op de kermis over mijn bedrijf in het ontwerpen en ontwikkelen van websites, besloten we om elkaar te ontmoeten en te brainstormen over mogelijke projecten.
 

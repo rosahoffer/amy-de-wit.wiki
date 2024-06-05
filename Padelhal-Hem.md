@@ -9,29 +9,6 @@ Recentelijk zijn Jan en Arie begonnen met het verhuren van Padelbanen en dit loo
 ## Werkzaamheden:
 
 **Branding:**
-- Ontwerp van een nieuw logo voor Padelhal Hem
-- Ontwikkeling van een huisstijl/brandbook
-
-**Website:**
-- Aangepast ontwerp van de website in Figma
-- Ontwikkeling van de website
-
-**Pagina's:**
-- Home
-- Aparte pagina's voor Padel en Tennis
-- Toernooien
-- Kantine
-- Contact
-- Integratie van een externe link voor het reserveren van een padelbaan
-
-## Samenvatting
-**In dit project hebben we een spannende kans gekregen om de branding en website te ontwikkelen voor Padelhal Hem. Na een inspirerend gesprek met Jan Langedijk, hebben we duidelijk de werkzaamheden vastgesteld die nodig zijn voor het succes van dit project. Met een focus op het ontwerpen van een frisse branding en het bouwen van een gebruiksvriendelijke website, zijn we klaar om de Padelhal Hem online te laten schitteren.**
-
-Natuurlijk, laten we de werkzaamheden in deze documentatie uitgebreider beschrijven:
-
-## Werkzaamheden:
-
-**Branding:**
 - **Ontwerp van een nieuw logo voor Padelhal Hem:** Dit omvat het creatieve proces van het bedenken en ontwikkelen van een uniek en herkenbaar logo dat de identiteit van Padelhal Hem gaat vertegenwoordigen. Jan en ik hebben verschillende concepten verkend, rekening houdend met de waarden, doelgroep en esthetiek van het bedrijf.
 
 - **Ontwikkeling van een huisstijl/brandbook:** Na het vaststellen van het logo moet er een een uitgebreide huisstijl ontwikkeld die consistente richtlijnen biedt voor het gebruik van merkelementen, zoals kleuren, typografie, en grafische elementen. Dit brandbook dient als een referentiepunt voor alle toekomstige communicatie van Padelhal Hem, zowel online als offline.
@@ -51,3 +28,6 @@ Natuurlijk, laten we de werkzaamheden in deze documentatie uitgebreider beschrij
 - **Contact:** Contactgegevens en een contactformulier waarmee bezoekers eenvoudig in contact kunnen komen met het team van Padelhal Hem.
 
 **Integratie van een externe link voor het reserveren van een padelbaan:** Een naadloze integratie tot stand bouwen met een externe reserveringsdienst (Meet and Play), waardoor bezoekers direct via de website een padelbaan kunnen reserveren.
+
+## Samenvatting
+**In dit project hebben we een spannende kans gekregen om de branding en website te ontwikkelen voor Padelhal Hem. Na een inspirerend gesprek met Jan Langedijk, hebben we duidelijk de werkzaamheden vastgesteld die nodig zijn voor het succes van dit project. Met een focus op het ontwerpen van een frisse branding en het bouwen van een gebruiksvriendelijke website, zijn we klaar om de Padelhal Hem online te laten schitteren.**

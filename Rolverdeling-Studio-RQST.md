@@ -13,10 +13,10 @@ In een streven naar meer structuur binnen onze organisatie hebben we besloten om
 
 ### 💻 Joelle
 
-- **Development Lead:** Als leider van ons ontwikkelingsteam ben jij verantwoordelijk voor het leiden van alle technische aspecten van websiteontwikkeling. Dit omvat het plannen en uitvoeren van ontwikkelingsprojecten, het waarborgen van codekwaliteit en het coördineren van taken om deadlines te halen.
-- **Quality Assurance:** Je waarborgt de kwaliteit van onze websites door tests uit te voeren en te controleren op bugs, zodat ze voldoen aan de gestelde normen en specificaties.
-- **SEO:** Je implementeert SEO-strategieën om ervoor te zorgen dat onze websites goed scoren in zoekmachines zoals Google.
-- **Project Management:** Je beheert ontwikkelingsprojecten van begin tot eind, inclusief planning, taaktoewijzing en klantcommunicatie.
+- **Development Lead:** Als leider van ons ontwikkelingsteam ben ik verantwoordelijk voor het leiden van alle technische aspecten van websiteontwikkeling. Dit omvat het plannen en uitvoeren van ontwikkelingsprojecten, het waarborgen van codekwaliteit en het coördineren van taken om deadlines te halen.
+- **Quality Assurance:** Ik waarborg de kwaliteit van onze websites door tests uit te voeren en te controleren op bugs, zodat ze voldoen aan de gestelde normen en specificaties.
+- **SEO:** Ik implementeer SEO-strategieën om ervoor te zorgen dat onze websites goed scoren in zoekmachines zoals Google.
+- **Project Management:** Ik beheer ontwikkelingsprojecten van begin tot eind, inclusief planning, taaktoewijzing en klantcommunicatie.
 
 ### 🤝 Samenwerking
 

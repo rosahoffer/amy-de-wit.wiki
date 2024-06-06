@@ -24,3 +24,10 @@ Om meer structuur te brengen binnen onze organisatie hebben we afgesproken om ee
 ### Extern
 
 - **Boekhouding:** De boekhoudingstaken van ons bedrijf worden uitbesteed aan externe boekhoudprofessionals. Zij zijn verantwoordelijk voor het bijhouden van financiële records, het opstellen van financiële overzichten en het indienen van belastingaangiften namens ons bedrijf.
+
+### Planning en Flexibiliteit
+
+We hechten veel waarde aan respect voor elkaars planningen en zijn flexibel in het omgaan met veranderingen. Het kan namelijk voorkomen dat onze planningen onverwacht veranderen vanwege externe verplichtingen.
+
+Soms moeten we allebei onverwachts extra werken en daar hebben we begrip voor. Rosa kan alleen doordeweeks aan ons bedrijf werken vanwege haar bijbaan in het weekend, terwijl Joelle standaard op dinsdag en donderdag werkt om extra geld te verdienen. Daarom werkt Joelle extra aan ons bedrijf in het weekend, zodat we beiden ongeveer evenveel uren investeren.
+

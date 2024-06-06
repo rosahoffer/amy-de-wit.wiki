@@ -1,5 +1,7 @@
 ## 🌟 Samenwerking van ons bedrijf 🌟
 
+### Inleiding
+
 In een streven naar meer structuur binnen onze organisatie hebben we besloten om een duidelijkere taakverdeling te implementeren. Dit zal worden toegepast in al onze toekomstige projecten. De taakverdeling benadrukt niet alleen individuele verantwoordelijkheid, maar biedt ook een kader voor samenwerking en duidelijkheid.
 
 ### 🎨 Rosa

@@ -17,6 +17,8 @@
 4. [Integreren](./4.-Integreren)  
 5. [Testen](./5.-Testen)
 
+[Reflectie op het project](./Reflectie-op-het-project)
+
 ## 🤝 Samenwerking Studio RQST
 
 - [Daily Stand-ups](./Daily-Standups) 

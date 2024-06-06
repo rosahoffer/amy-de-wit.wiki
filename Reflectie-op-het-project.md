@@ -28,7 +28,7 @@ Voor het eerste klantgesprek met Amy heb ik goed geluisterd naar haar wensen en 
 
 Amy wilde dat wij ook de content voor de website zouden schrijven. Daarom ben ik begonnen met het ontwerpen van de homepage in Figma, eerst op desktopformaat, zodat ik groots kon denken en ontwerpen. Ik integreerde meteen de content in de homepage, zodat Amy een volledig beeld kreeg van hoe de pagina eruit zou zien.
 
-**Na het ontvangen van feedback op het eerste ontwerp van de homepage van Amy:**
+**Feedback op het eerste ontwerp van de homepage van Amy:**
 
 - _Amy wilde zich volledig richten op herstel, dus woorden zoals "ontspanning" en "rust" moesten worden verwijderd._
   
